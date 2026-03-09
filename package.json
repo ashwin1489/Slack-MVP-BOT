@@ -1,0 +1,20 @@
+{
+  "name": "slack-ai-data-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/google-genai": "^2.1.24",
+    "@slack/bolt": "^4.6.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "langchain": "^1.2.29",
+    "pg": "^8.20.0"
+  }
+}
